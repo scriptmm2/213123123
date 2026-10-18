@@ -384,6 +384,8 @@ connect(workspace.DescendantAdded, function(object)
 end)
 radarSweep(true)
 
+
+
 -- Cluster-aware pick: prefer close coins sitting in dense groups, so the
 -- route sweeps whole clusters instead of zigzagging across the map.
 local CLUSTER_RADIUS = 24
